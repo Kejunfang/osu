@@ -34,3 +34,10 @@ Profile link: https://osu.ppy.sh/users/38006694
 
 1. ***触发行程*** : 0.5mm
 2. ***两个RT值*** : 0.15mm
+
+
+# Other Setting and Map
+
+- [trading map](docs/trading-map.md)
+- [tablet 1000Hz firmware](https://xstarry.dev/firmware)
+- [keyboard webdriver](docs/keyboard-webdriver.md)
