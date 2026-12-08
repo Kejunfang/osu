@@ -1,35 +1,34 @@
 # Osu Config
-===
+
+![profile picture](assets/profile.png)
+
+Profile link: https://osu.ppy.sh/users/38006694
 
 # Skin
----
 
 1. Rafis(HDDT):  https://skins.osuck.net/skins/166?tab=downloads
 2. Default: https://skins.osuck.net/skins/866?tab=downloads
 
 # Devices
----
 1. 键盘 SayoDevice O3C / O3C++
 2. Wooting 键盘
 3. Wacom CTL-472 (One by Wacom)
 
 # Area
----
 
-## Size
+### Size
 - ***Width*** : 58
 - ***Height*** : 45.24
 
-## Position
+### Position
 - ***X*** : 83.06
 - ***Y*** : 26.43 
 
-## Rotation
+### Rotation
 
 180
 
 # Keyboard Setting
----
 
 > Rapid Trigger must be open
 
